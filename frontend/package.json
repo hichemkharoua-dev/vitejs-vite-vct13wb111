@@ -1,0 +1,23 @@
+{
+  "name": "encheghaliyat-frontend",
+  "version": "1.0.0",
+  "description": "منصة انشغالاتي - الواجهة الأمامية",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.0",
+    "axios": "^1.3.0",
+    "leaflet": "^1.9.3",
+    "react-leaflet": "^4.2.1",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "vite": "^4.1.0",
+    "@vitejs/plugin-react": "^3.1.0"
+  }
+}
